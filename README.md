@@ -1,0 +1,1 @@
+These codes I made to crawl and parse competitor prices using SQL and Python
